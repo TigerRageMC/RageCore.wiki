@@ -2,7 +2,7 @@
 ### Permissions for this plugin may not work just yet. Still working on it, and permissions maybe changing soon.
 
 * core.clear: Permission for clear command
-* core.kill: Permission for kill command
+* core.kill: Permission for kill/suicide command
 * core.creload: Permission for creload command
 * core.day: Permission for day command
 * core.night: Permission for night command
