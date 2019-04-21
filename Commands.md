@@ -4,6 +4,7 @@
 
 * /clear: Clears a persons inventory. 
 * /kill: Kills a player
+* /suicide: Takes your own life
 * /creload: Reloads config
 * /core: Help page (Not setup)
 * /day: Makes it day
