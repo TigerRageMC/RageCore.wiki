@@ -15,3 +15,10 @@
 * core.gms: Permission for gms command
 * core.gma: Permission for gma command
 * core.gmsp: Permission for gmsp command
+* core.motd.check
+* core.motd.set
+* core.motd.setsystem
+* core.tp
+* core.tphere
+* core.tpo
+* core.tpohere
