@@ -18,3 +18,11 @@
 * /gms: Survival mode
 * /gma Adventure mode
 * /gmsp Spectator mode
+* /motd
+* /setmotd
+* /setsystemmotd
+* /tp
+* /tphere
+* /tpo
+* /tpohere
+* /rules
