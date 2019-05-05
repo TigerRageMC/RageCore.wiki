@@ -15,10 +15,7 @@
 * /fly: Enables fly for a player
 * /ping: Gets a players ms
 * /inventory: Opens a players inventory.
-* /gmc: Creative mode
-* /gms: Survival mode
-* /gma Adventure mode
-* /gmsp Spectator mode
+* /gamemode
 * /motd
 * /setmotd
 * /setsystemmotd
