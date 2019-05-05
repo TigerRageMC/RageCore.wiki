@@ -11,10 +11,7 @@
 * core.fly: Permission for fly command
 * core.ping: Permission for ping command
 * core.inventory: Permission for inventory command
-* core.gmc: Permission for gmc command
-* core.gms: Permission for gms command
-* core.gma: Permission for gma command
-* core.gmsp: Permission for gmsp command
+* core.gamemode: Permission for gamemodes
 * core.motd.check
 * core.motd.set
 * core.motd.setsystem
